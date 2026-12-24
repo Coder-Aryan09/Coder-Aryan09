@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Aryan Singh
 
-### `Software Engineer in the Making • Competitive Programmer • AI & Full-Stack Developer`
+### `Computer Science Student • Competitive Programmer • Full-Stack & AI Developer`
 
 <p align="center">
   <a href="https://github.com/Coder-Aryan09">
@@ -18,17 +18,15 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **3rd-year B.Tech engineering student** focused on building real-world software while sharpening my problem-solving skills through competitive programming.
+I'm pursuing a **B.Tech in Computer Science at JSS Academy of Technical Education**, expected to graduate in 2028. I build full-stack products and enjoy solving difficult algorithmic problems.
 
-* 💻 **Competitive Programming:** Codeforces • CodeChef • C++ • DSA
-* 🌐 **Development:** React • Node.js • Express • Spring Boot • PostgreSQL
-* 🤖 **AI Engineering:** LLMs • RAG • LangGraph • Agentic AI • Vector Databases
-* ☁️ **Engineering:** Docker • Kubernetes • AWS • CI/CD
-* 🏗️ Currently building systems around **AI agents, full-stack applications and distributed backend architectures**
-* 🧠 Solved **2000+ programming problems** across all platforms
-* 🔥 Maintained long-term competitive programming streaks
-* 🏆 Participated in hackathons and engineering competitions
-* 🎯 Currently working toward becoming a stronger **Software Engineer / Backend & AI Engineer**
+* 💻 **Competitive programming:** Codeforces Expert (1600+), LeetCode Knight (peak 2043), CodeChef 3-Star (peak 1768)
+* 🌐 **Development:** C++, Python, JavaScript, Java, Node.js, Express, React, Socket.io
+* 🗄️ **Data:** MongoDB, PostgreSQL, Supabase, Prisma
+* 🤖 **AI systems:** LangChain, LangGraph, RAG, Mistral, Qdrant, WebSockets
+* ☁️ **Tools:** AWS, Docker, Linux, Git, Postman, Vercel
+* 🧠 Solved **2,000+ DSA problems**, competed in **150+ contests**, and kept a **600+ day active streak**
+* 🏆 **ICPC Regionalist 2026** — All India Rank 331
 
 > **I like understanding how systems work, then building them myself.**
 
@@ -40,29 +38,24 @@ I'm a **3rd-year B.Tech engineering student** focused on building real-world sof
 <tr>
 <td width="50%">
 
-### 🤖 AI & Agentic Systems
+### 🌐 Full-Stack Products
 
-* RAG pipelines
-* AI assistants
-* LangGraph workflows
-* Tool-using agents
-* LLM integrations
-* Vector search
-* AI automation
+* Marketplace and e-commerce applications
+* REST APIs and JWT authentication
+* Real-time notifications with Socket.io
+* Payment integrations and reliable workflows
+* MongoDB and PostgreSQL data models
 
 </td>
-
 <td width="50%">
 
-### 🌐 Full-Stack Systems
+### 🤖 AI & Voice Systems
 
-* REST APIs
-* Authentication & authorization
-* Real-time applications
-* Database-backed systems
-* Payment workflows
-* Microservices
-* Cloud deployments
+* LangGraph agent workflows
+* Retrieval-augmented generation
+* Vector search with Qdrant
+* Streaming speech recognition and synthesis
+* Real-time voice applications
 
 </td>
 </tr>
@@ -71,28 +64,20 @@ I'm a **3rd-year B.Tech engineering student** focused on building real-world sof
 
 ### ⚡ Competitive Programming
 
-* Data Structures & Algorithms
-* Dynamic Programming
-* Graph Algorithms
-* Trees
-* Greedy Algorithms
-* Number Theory
-* C++
+* Data structures and algorithms
+* Dynamic programming and graphs
+* Trees, greedy methods, and number theory
+* C++ problem solving and contest practice
 
 </td>
-
 <td width="50%">
 
-### ☁️ Infrastructure
+### 🔐 Security & Infrastructure
 
-* Docker
-* Kubernetes
-* AWS
-* GitHub Actions
-* Nginx
-* Redis
-* PostgreSQL
-* MongoDB
+* Hyperledger Fabric traceability
+* Cryptographic product verification
+* Docker, AWS, Linux, and Vercel
+* WebSockets and distributed application basics
 
 </td>
 </tr>
@@ -105,107 +90,88 @@ I'm a **3rd-year B.Tech engineering student** focused on building real-world sof
 ### Languages
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=cpp,python,javascript,typescript,java,sql" />
+<img src="https://skillicons.dev/icons?i=cpp,python,javascript,java,sql" />
 </p>
 
 ### Frontend
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,sass" />
+<img src="https://skillicons.dev/icons?i=react,html,css" />
 </p>
 
 ### Backend & Databases
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,postgres,mongodb,redis,supabase" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,supabase" />
 </p>
 
-### AI / ML
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
-</p>
-
-**Also working with:** LangChain • LangGraph • RAG • Vector Databases • LLM APIs • Streamlit • NumPy • Pandas • Scikit-learn
+**Also working with:** Socket.io • Prisma • LangChain • LangGraph • Mistral • Qdrant • REST APIs • WebSockets • JWT
 
 ### Cloud, DevOps & Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,nginx,git,github,linux" />
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,postman,vercel" />
 </p>
 
 ---
 
 # 🔥 Featured Projects
 
-### 🎙️ Roger AI — AI Air Traffic Control Simulator
+### 🛍️ Cambiare — Hyperlocal Marketplace
 
-> An AI-powered voice simulator for aviation training and education.
+> A marketplace for college students, built around nearby discovery and real-time buying and selling.
 
-**Highlights**
+* Geospatial filtering with sub-150 ms response times
+* Denormalized product snapshots that preserve point-of-sale data integrity and reduce read queries by about 35%
+* REST APIs, Socket.io notifications, and JWT authentication
+* Razorpay integration designed for consistent payment workflows
 
-* 🎙️ Real-time voice interaction
-* 🧠 LangGraph-based agentic workflow
-* 🗣️ Deepgram Nova-3 for speech recognition
-* 🔊 Rime TTS for realistic ATC communication
-* 📚 Qdrant vector database with aviation knowledge
-* ⚡ WebSocket-based real-time communication
-* 🗄️ MongoDB transcript storage
-* 🤖 Mistral models for reasoning and embeddings
+**Stack:** `MongoDB` `Express` `React` `Node.js` `Razorpay` `JWT` `Socket.io`
 
-**Stack:** `Node.js` `LangGraph` `Mistral` `Deepgram` `Rime` `Qdrant` `MongoDB` `WebSockets`
+### 💊 PharmaChain — Anti-Counterfeit Medicine Platform
 
----
+> A blockchain-based platform for medicine provenance, verification, and recall workflows.
 
-### 💊 PharmaChain — Medicine Supply Chain Security
+* Hyperledger Fabric traceability with optimized ledger queries and indexed lookups
+* Multi-layer authentication using TIJ/M2M signatures, RSA/ECDSA, AES, and JWT
+* 99.5% verification reliability across 1,000+ simulated medicine transactions
+* Provenance and recall workflows that reduced counterfeit-detection time by 60% against manual verification
 
-> A secure pharmaceutical supply-chain platform designed to help verify medicine authenticity and trace products across the supply chain.
+**Stack:** `Hyperledger Fabric` `MERN` `Docker` `RSA/ECDSA` `AES` `JWT`
 
-**Highlights**
+### 🎙️ Roger AI — AI Air Traffic Control Voice Simulator
 
-* 🔐 Cryptographic medicine verification
-* ⛓️ Hyperledger Fabric based traceability
-* 📱 React Native verification application
-* 🌳 Merkle-tree based integrity architecture
-* 🔑 RSA-4096 • ECDSA P-256 • AES-256
-* ☁️ Docker + Kubernetes + AWS infrastructure
-* 🤖 AI-assisted analysis and intelligence
+> A real-time voice simulator for aviation training, backed by retrieval over FAA/ICAO material.
 
-**Stack:** `React` `React Native` `Spring Boot` `Node.js` `Hyperledger Fabric` `PostgreSQL` `MongoDB` `Redis` `AWS` `Kubernetes`
+* LangGraph and WebSockets for interactive voice sessions
+* RAG over 1,912 FAA/ICAO knowledge chunks, with 92% retrieval precision on procedure queries
+* Deepgram Nova-3 speech recognition and Rime text-to-speech
+* MongoDB transcript persistence; supports 50+ concurrent sessions
+* Asynchronous speech, model, and synthesis flow reduced end-to-end voice response latency by 28%
 
----
-
-### 🏥 MediSync AI — AI Healthcare Assistant
-
-> An AI-powered healthcare platform combining conversational AI, document processing and retrieval-augmented generation.
-
-**Highlights**
-
-* 🤖 AI symptom assistance
-* 📄 Medical document OCR
-* 🔎 Vector-based retrieval
-* 🧠 RAG pipeline
-* 💬 AI-powered healthcare interface
-* ⚡ Streamlit AI prototype
-* 🌐 Full-stack web interface
-
-**Stack:** `Python` `RAG` `LLMs` `Streamlit` `React` `Vector Database`
+**Stack:** `MERN` `LangGraph` `Mistral` `Qdrant` `Deepgram` `Rime` `WebSockets`
 
 ---
 
 # 🧠 Competitive Programming
 
-Competitive programming is one of the ways I continuously improve my problem-solving and algorithmic thinking.
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Codeforces-Specialist-1f8acb?style=for-the-badge&logo=codeforces&logoColor=white" />
-  <img src="https://img.shields.io/badge/500%2B-Problems%20Solved-181717?style=for-the-badge&logo=leetcode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Codeforces-Expert%20(1600%2B)-1f8acb?style=for-the-badge&logo=codeforces&logoColor=white" />
+  <img src="https://img.shields.io/badge/LeetCode-Knight%20(2043%20peak)-181717?style=for-the-badge&logo=leetcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/CodeChef-3--Star%20(1768%20peak)-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+  <img src="https://img.shields.io/badge/2000%2B-Problems%20Solved-181717?style=for-the-badge&logo=leetcode&logoColor=white" />
 </p>
 
-### Areas I Practice
+**ICPC Regionalist 2026:** All India Rank 331  
+**Practice:** `Dynamic Programming` • `Graphs` • `Trees` • `Greedy` • `DSU` • `Segment Trees` • `Binary Search` • `Number Theory` • `Bit Manipulation`
 
-`Dynamic Programming` • `Graphs` • `Trees` • `Greedy` • `DSU` • `Segment Trees` • `Binary Search` • `Number Theory` • `Bit Manipulation` • `Recursion`
+### Competitions & Honors
+
+* Meta Hacker Cup 2025 — Round 1 qualified
+* SHASHTRA Programming Contest 2025 (IIT Madras) — Finalist
+* CodeDuels 2026 — Finalist, Rank 6
+* StarForge Hackathon 2026 — Winner
+* Smart India Hackathon 2026 internal round — Winner
 
 ### Platforms
 
@@ -213,13 +179,27 @@ Competitive programming is one of the ways I continuously improve my problem-sol
   <a href="https://codeforces.com/">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
   </a>
+  <a href="https://leetcode.com/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
   <a href="https://www.codechef.com/">
     <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
   </a>
-  <a href="https://cses.fi/">
-    <img src="https://img.shields.io/badge/CSES-Algorithms-111111?style=for-the-badge" />
+  <a href="https://icpc.global/">
+    <img src="https://img.shields.io/badge/ICPC-Regionalist-111111?style=for-the-badge" />
   </a>
 </p>
+
+---
+
+## 👥 Leadership & Experience
+
+**Programmer, Core Team Member — Nibble Computer Society** · May 2025–Present
+
+* Managed CODEX’25 programming workshop for 200+ participants, coordinating problem curation, judging, and live contest operations
+* Led post-contest technical discussions and interviewed prospective society members on problem-solving and DSA fundamentals
+* Designed problems and edge-case tests for CODEOps’25, validating constraints for 50+ participants
+* Mentored junior programmers in graphs, dynamic programming, and complexity analysis
 
 ---
 
@@ -240,7 +220,6 @@ Competitive programming is one of the ways I continuously improve my problem-sol
 </p>
 
 ---
-
 
 ## 📈 Contribution Activity
 
@@ -271,48 +250,22 @@ Competitive programming is one of the ways I continuously improve my problem-sol
 
 # 📚 Currently Learning
 
-```text
-Backend Engineering
-        │
-        ├── Node.js / Express
-        ├── Spring Boot
-        ├── PostgreSQL
-        ├── Redis
-        └── Microservices
-
-AI Engineering
-        │
-        ├── RAG
-        ├── LangGraph
-        ├── Agentic Workflows
-        ├── Vector Databases
-        └── LLM Systems
-
-Infrastructure
-        │
-        ├── Docker
-        ├── Kubernetes
-        ├── AWS
-        └── CI/CD
-
-Problem Solving
-        │
-        ├── Competitive Programming
-        ├── Advanced DSA
-        └── ICPC-style Problems
-```
+* Full-stack application architecture and dependable payment workflows
+* AI agents, RAG, and real-time voice systems
+* System design fundamentals, REST APIs, and WebSockets
+* Advanced algorithms through competitive programming
 
 ---
 
 # 🎯 2026 Goals
 
-* [ ] Reach **Codeforces Expert**
-* [ ] Build production-grade backend systems
-* [ ] Go deeper into **distributed systems**
-* [ ] Build reliable **agentic AI workflows**
-* [ ] Strengthen system design fundamentals
+* [x] Reach **Codeforces Expert**
+* [x] Qualify as an **ICPC Regionalist**
+* [x] Win a hackathon
+* [ ] Keep building and improving production-minded full-stack systems
+* [ ] Go deeper into distributed systems and system design
+* [ ] Build reliable agentic AI workflows
 * [ ] Contribute to open source
-* [ ] Ship more projects that solve actual problems
 
 ---
 
