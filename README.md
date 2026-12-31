@@ -262,10 +262,10 @@ I'm pursuing a **B.Tech in Computer Science at JSS Academy of Technical Educatio
 * [x] Reach **Codeforces Expert**
 * [x] Qualify as an **ICPC Regionalist**
 * [x] Win a hackathon
-* [ ] Keep building and improving production-minded full-stack systems
-* [ ] Go deeper into distributed systems and system design
-* [ ] Build reliable agentic AI workflows
-* [ ] Contribute to open source
+* [x] Keep building and improving production-minded full-stack systems
+* [x] Go deeper into distributed systems and system design
+* [x] Build reliable agentic AI workflows
+* [x] Contribute to open source
 
 ---
 
